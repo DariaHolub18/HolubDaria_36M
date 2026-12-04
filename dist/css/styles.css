@@ -10912,6 +10912,15 @@ header.masthead h1, header.masthead .h1 {
   left: 0;
   opacity: 0.5;
 }
+.educational-notice {
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    color: #777;
+    margin: 20px auto 10px;
+    max-width: 1000px;
+    padding: 0 15px;
+}
 
 footer.footer {
   padding-top: 4rem;
