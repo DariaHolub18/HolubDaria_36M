@@ -1,69 +1,129 @@
-# [Start Bootstrap - Landing Page](https://startbootstrap.com/theme/landing-page/)
+# Fruitables HTML Template — FARMFRESH
 
-[Landing Page](https://startbootstrap.com/theme/landing-page/) is a multipurpose landing page template for [Bootstrap](https://getbootstrap.com/) created by [Start Bootstrap](https://startbootstrap.com/).
+**Organic produce marketplace. Farm to Table, Fresh Daily.**
 
-## Preview
+A warm, premium HTML template for organic food e-commerce — featuring Fraunces serif display type, clean Outfit body text, forest green and brown accents on a cream ground, product cards with organic badges, a working cart demo, and fully responsive layouts across 4 pages.
 
-[![Landing Page Preview](https://assets.startbootstrap.com/img/screenshots/themes/landing-page.png)](https://startbootstrap.github.io/startbootstrap-landing-page/)
+---
 
-**[View Live Preview](https://startbootstrap.github.io/startbootstrap-landing-page/)**
+## 📸 Screenshot
 
-## Status
+![Homepage Preview](screenshot.png)
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/StartBootstrap/startbootstrap-landing-page/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-landing-page.svg)](https://www.npmjs.com/package/startbootstrap-landing-page)
+## Live Pages
 
-## Download and Installation
+| Page | File | Description |
+|------|------|-------------|
+| Home | [index.html](index.html) | Hero, categories, featured products, testimonials, newsletter |
+| Shop | [shop.html](shop.html) | Full product grid, category filter tabs, sidebar filters |
+| About | [about.html](about.html) | Company story, mission, values grid, team section |
+| Contact | [contact.html](contact.html) | Contact cards, form, FAQ, location & hours |
 
-To begin using this template, choose one of the following options to get started:
+---
 
-* [Download the latest release on Start Bootstrap](https://startbootstrap.com/theme/landing-page/)
-* Install via npm: `npm i startbootstrap-landing-page`
-* Clone the repo: `git clone https://github.com/StartBootstrap/startbootstrap-landing-page.git`
-* [Fork, Clone, or Download on GitHub](https://github.com/StartBootstrap/startbootstrap-landing-page)
+## Features
 
-## Usage
+- **Fraunces + Outfit** from Google Fonts — warm serif display, clean sans body
+- **Forest green / brown / cream** color system with 50+ CSS custom properties
+- **Product cards** with image, price badge, organic/new/sale badges, add-to-cart buttons
+- **Cart demo** with header counter, add animation, and "Added!" tooltip
+- **Category filter tabs** on shop page with animated transitions
+- **Sticky sidebar** with category, price, and certification filters
+- **IntersectionObserver reveals** with stagger animations
+- **Responsive** — 980px two-column, 720px single-column + hamburger menu
+- **Reduced motion** respected via `prefers-reduced-motion`
+- **Newsletter forms** with validation, success/error states (no alerts)
+- **Footer** with brand, links, newsletter, payment icons, dynamic year
+- **Zero frameworks** — pure HTML, CSS, vanilla JS
 
-### Basic Usage
+---
 
-After downloading, simply edit the HTML and CSS files included with `dist` directory. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
+## Quick Start
 
-### Advanced Usage
+1. Open `index.html` in any browser — no build step required.
+2. All 31 images are pre-loaded in `assets/img/`.
+3. Customize colors by editing CSS custom properties in `:root`.
 
-Clone the source files of the theme and navigate into the theme's root directory. Run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `package.json` file to see which scripts are included.
+```bash
+# Or serve locally
+cd fruitables-html-template
+python3 -m http.server 8080
+# Open http://localhost:8080
+```
 
-#### npm Scripts
+---
 
-* `npm run build` builds the project - this builds assets, HTML, JS, and CSS into `dist`
-* `npm run build:assets` copies the files in the `src/assets/` directory into `dist`
-* `npm run build:pug` compiles the Pug located in the `src/pug/` directory into `dist`
-* `npm run build:scripts` brings the `src/js/scripts.js` file into `dist`
-* `npm run build:scss` compiles the SCSS files located in the `src/scss/` directory into `dist`
-* `npm run clean` deletes the `dist` directory to prepare for rebuilding the project
-* `npm run start:debug` runs the project in debug mode
-* `npm start` or `npm run start` runs the project, launches a live preview in your default browser, and watches for changes made to files in `src`
+## File Structure
 
-You must have npm installed in order to use this build environment.
+```
+fruitables-html-template/
+├── index.html              # Home page
+├── shop.html               # Shop with filters
+├── about.html              # About / story
+├── contact.html            # Contact form & FAQ
+├── README.md               # This file
+└── assets/
+    ├── css/
+    │   └── style.css       # Full design system (750+ lines)
+    ├── js/
+    │   └── main.js         # Burger, reveals, cart, forms
+    └── img/
+        ├── hero-img.jpg          # Hero background
+        ├── fruite-item-1..6.jpg  # Fruit product images
+        ├── vegetable-item-1..6   # Vegetable product images
+        ├── best-product-1..6.jpg # Featured products
+        ├── testimonial-1.jpg     # Testimonial avatar
+        ├── avatar.jpg            # Default avatar
+        ├── banner-fruits.jpg     # About banner
+        ├── payment.png           # Payment methods
+        └── ...                   # (31 images total)
+```
 
-## Bugs and Issues
+---
 
-Have a bug or an issue with this template? [Open a new issue](https://github.com/StartBootstrap/startbootstrap-landing-page/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](https://startbootstrap.com/theme/landing-page/).
+## Tech Stack
 
-## About
+| Layer | Technology |
+|-------|-----------|
+| Markup | Semantic HTML5 |
+| Styling | CSS3 Custom Properties, Grid, Flexbox |
+| Scripts | Vanilla JavaScript (ES6, IIFE) |
+| Fonts | Google Fonts (Fraunces, Outfit) |
+| Animations | IntersectionObserver + CSS transitions |
+| Frameworks | None — zero dependencies |
 
-Start Bootstrap is an open source library of free Bootstrap templates and themes. All of the free templates and themes on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
+---
 
-* <https://startbootstrap.com>
-* <https://twitter.com/SBootstrap>
+## Customization
 
-Start Bootstrap was created by and is maintained by **[David Miller](https://davidmiller.io/)**.
+All design tokens live in `:root` inside `assets/css/style.css`:
 
-* <https://davidmiller.io>
-* <https://twitter.com/davidmillerhere>
-* <https://github.com/davidtmiller>
+```css
+:root {
+  --green-700: #15803D;    /* Primary green */
+  --brown-700: #92400E;    /* Secondary brown */
+  --cream: #fffbeb;         /* Background */
+  --dark-900: #1C1917;      /* Text */
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Outfit', sans-serif;
+}
+```
 
-Start Bootstrap is based on the [Bootstrap](https://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
+Swap these values to rebrand the entire template in seconds.
 
-## Copyright and License
+---
 
-Copyright 2013-2023 Start Bootstrap LLC. Code released under the [MIT](https://github.com/StartBootstrap/startbootstrap-landing-page/blob/master/LICENSE) license.
+## SEO Keywords
+
+organic produce, farm fresh delivery, organic fruits, organic vegetables, farm to table, local organic food, fresh produce online, organic marketplace, healthy food delivery, farm fresh produce
+
+---
+
+## License
+
+Free for personal and commercial use. Attribution appreciated but not required.
+
+---
+
+Let's Build Something Together 🚀
+https://tally.so/r/q4q1L9
